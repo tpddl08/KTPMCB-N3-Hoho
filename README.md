@@ -7,3 +7,9 @@
 - Trần Thị Mỹ Dung - 50.01.104.032
 - Nguyễn Thị Bích Hằng - 50.01.104.040
 
+#Tải các phần này về máy trước
+- XAMPP 8.5.13: https://www.apachefriends.org/index.html
+- Python 3.14: https://www.python.org/downloads/release/python-31410/
+- Postman: https://www.postman.com/downloads/
+- Composer: https://getcomposer.org/download/
+- Moodle 5.3.0: https://github.com/moodle/moodle/releases/tag/v5.3.0
