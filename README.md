@@ -1,5 +1,5 @@
-# Kiểm thử phần mềm cơ bản thứ 4 ca 3 nhóm 3 Hoho
-
+# KIỂM THỬ ỨNG DỤNG MÃ NGUỒN MỞ MOODLE
+# Lớp 2611COMP130701
 # Danh sách các thành viên trong nhóm:
 - Huỳnh Hoàng Phúc - 50.01.104.121
 - Trần Phước Đạt - 50.01.104.028
@@ -7,7 +7,7 @@
 - Trần Thị Mỹ Dung - 50.01.104.032
 - Nguyễn Thị Bích Hằng - 50.01.104.040
 
-#Tải các phần này về máy trước
+# Tải các phần này về máy trước
 - XAMPP 8.5.13: https://www.apachefriends.org/index.html
 - Python 3.14: https://www.python.org/downloads/release/python-31410/
 - Postman: https://www.postman.com/downloads/
