@@ -12,4 +12,5 @@
 - Python 3.14: https://www.python.org/downloads/release/python-31410/
 - Postman: https://www.postman.com/downloads/
 - Composer: https://getcomposer.org/download/
+- Docker: https://docs.docker.com/desktop/setup/install/windows-install/
 - Moodle 5.3.0: https://github.com/moodle/moodle/releases/tag/v5.3.0
