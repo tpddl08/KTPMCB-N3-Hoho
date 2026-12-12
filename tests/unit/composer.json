@@ -1,0 +1,18 @@
+{
+    "name": "tranphuocdat/ktpmcb-n3-hoho",
+    "autoload": {
+        "psr-4": {
+            "Tranphuocdat\\KtpmcbN3Hoho\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Trần Phước Đạt",
+            "email": "5001104028@student.hcmue.edu.vn"
+        }
+    ],
+    "require": {},
+    "require-dev": {
+        "phpunit/phpunit": "^13.5"
+    }
+}
