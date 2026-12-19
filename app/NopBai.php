@@ -10,10 +10,10 @@ final class NopBai
         if ($soNgayTre <= 0) {                              // N1
             return $diemGoc;                                // N2
         }
-        if (!$choPhepNopMuon) {                             // N4
+        if (!$choPhepNopMuon) {                             // N3
+            return 0.0;                                     // N4
         }
-        if ($soNgayTre >= 7) {                            // N3
-            return 0.0;                                        // N5
+        if ($soNgayTre >= 7) {                               // N5
             return 0.0;                                     // N6
         }
         $phat = $soNgayTre * 10;                            // N7
