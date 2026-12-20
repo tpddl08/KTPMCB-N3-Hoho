@@ -16,7 +16,7 @@ final class NopBai
         if ($soNgayTre > 7) {                               // N5
             return 0.0;                                     // N6
         }
-        $phat = $soNgayTre * 10;                            // N7
+        $phat = $soNgayTre * 1;                            // N7
         return $diemGoc * (100 - $phat) / 100;              // N8
     }
 }
