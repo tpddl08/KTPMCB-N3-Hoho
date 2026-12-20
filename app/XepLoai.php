@@ -10,7 +10,7 @@ final class XepLoai
         if ($diem < 0 || $diem > 10) {                      // N1
             return 'Không hợp lệ';                          // N2
         }
-        if ($diem >= 9) {                                   // N3
+        if ($diem > 9) {                                   // N3
             return 'Xuất sắc';                              // N4
         }
         if ($diem >= 5) {                                   // N5
