@@ -17,7 +17,7 @@ final class GhiDanh
         if (!$trongThoiGianGhiDanh) {                       // N3
             return 'Ngoài thời gian ghi danh';              // N4
         }
-        if ($siSoHienTai >= $siSoToiDa) {                   // N5
+        if ($siSoHienTai > $siSoToiDa) {                   // N5
             return 'Khóa học đã đầy';                       // N6
         }
         return 'Hợp lệ';                                    // N7
