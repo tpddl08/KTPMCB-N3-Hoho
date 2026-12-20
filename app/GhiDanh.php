@@ -11,7 +11,7 @@ final class GhiDanh
         int $siSoHienTai,
         int $siSoToiDa
     ): string {
-        if ($trangThaiKhoa === 'mo') {                      // N1
+        if ($trangThaiKhoa !== 'mo') {                      // N1
             return 'Khóa học chưa mở';                      // N2
         }
         if (!$trongThoiGianGhiDanh) {                       // N3
