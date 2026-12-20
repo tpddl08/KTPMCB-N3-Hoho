@@ -14,7 +14,6 @@
 - Moodle 5.3.0: https://github.com/moodle/moodle/releases/tag/v5.3.0
 
 # Hướng dẫn làm việc cơ bản sau khi tải xong các thư viện trên
-- Cài Docker phải bật Hyper-V và Virtual Machine trước
 - Tải PHPUnit: composer install --working-dir=tests/unit
 - Tải Selenium:
     py -3.14 -m venv venv
