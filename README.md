@@ -8,7 +8,7 @@
 - Nguyễn Thị Bích Hằng - 50.01.104.040
 
 # Tải các phần này về máy trước
-- XAMPP hỗ trợ PHP 8.4: https://www.apachefriends.org/index.html
+- XAMPP: https://www.apachefriends.org/index.html
 - Python 3.14: https://www.python.org/downloads/release/python-31410/
 - Composer: https://getcomposer.org/download/
 - Moodle 5.3.0: https://github.com/moodle/moodle/releases/tag/v5.3.0
