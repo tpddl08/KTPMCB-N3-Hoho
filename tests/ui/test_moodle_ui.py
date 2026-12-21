@@ -1,4 +1,5 @@
 """Kiểm thử giao diện Moodle bằng Selenium (unittest + Page Object), 12 kịch bản.
+Khai báo AI: Claude hỗ trợ viết Page Object và các kịch bản; nhóm chạy trên Moodle 5.3.0 và rà soát.
 
 Chạy (Moodle phải đang chạy ở http://localhost:8080/):
     python tests/ui/test_moodle_ui.py -v

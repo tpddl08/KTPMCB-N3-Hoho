@@ -1,3 +1,4 @@
+# Khai báo AI: Claude hỗ trợ viết tệp này; nhóm đã chạy thử trên GitHub Actions.
 name: CI
 
 on: [push, pull_request]

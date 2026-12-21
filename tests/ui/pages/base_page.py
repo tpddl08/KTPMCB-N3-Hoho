@@ -1,4 +1,5 @@
-"""Lớp cha của mọi Page Object: địa chỉ Moodle, chờ tường minh, thao tác chung."""
+"""Lớp cha của mọi Page Object: địa chỉ Moodle, chờ tường minh, thao tác chung.
+Khai báo AI: Claude hỗ trợ viết; nhóm rà soát và chạy thử."""
 import os
 
 from selenium.webdriver.support import expected_conditions as EC

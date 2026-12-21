@@ -48,7 +48,7 @@ final class XepLoaiTest extends TestCase
         $this->assertSame('Xuất sắc', XepLoai::xepLoaiDiemKiemTra(9.0));
     }
 
-    // Bổ sung (BVA sát biên)
+    // Bổ sung (BVA sát biên). Khai báo AI: Claude hỗ trợ viết, nhóm đã rà soát và chạy lại.
     public function testTC04_09_satBienTrenKhongHopLe(): void
     {
         $this->assertSame('Không hợp lệ', XepLoai::xepLoaiDiemKiemTra(10.1));

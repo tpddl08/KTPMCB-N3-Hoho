@@ -33,7 +33,7 @@ final class NopBaiTest extends TestCase
         $this->assertSame(24.0, NopBai::tinhDiemNopMuon(80.0, 7, true));
     }
 
-    // Bổ sung (BVA / lớp tương đương)
+    // Bổ sung (BVA / lớp tương đương). Khai báo AI: Claude hỗ trợ viết, nhóm đã rà soát và chạy lại.
     public function testTC05_07_nopSomSoNgayTreAm(): void
     {
         $this->assertSame(80.0, NopBai::tinhDiemNopMuon(80.0, -1, true));
