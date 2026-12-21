@@ -13,7 +13,7 @@ final class NopBai
         if (!$choPhepNopMuon) {                             // N3
             return 0.0;                                     // N4
         }
-        if ($soNgayTre >= 7) {                               // N5
+        if ($soNgayTre > 7) {                               // N5
             return 0.0;                                     // N6
         }
         $phat = $soNgayTre * 10;                            // N7
