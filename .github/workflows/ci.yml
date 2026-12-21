@@ -1,1 +1,49 @@
+name: CI
 
+on: [push, pull_request]
+
+jobs:
+  unit:
+    name: Kiểm thử đơn vị (PHPUnit)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          coverage: pcov
+      - run: composer install --no-interaction --prefer-dist
+      - name: Chạy PHPUnit và đo độ bao phủ
+        run: vendor/bin/phpunit --log-junit reports/phpunit-junit.xml --coverage-html reports/coverage --coverage-text
+      - name: Lưu báo cáo (tải ở mục Artifacts)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bao-cao-phpunit
+          path: reports/
+
+  ui:
+    name: Kiểm thử giao diện (Selenium)
+    runs-on: ubuntu-latest
+    needs: unit
+    # Chỉ chạy khi kho có biến MOODLE_URL (Settings > Secrets and variables > Actions > Variables)
+    if: ${{ vars.MOODLE_URL != '' }}
+    env:
+      MOODLE_URL: ${{ vars.MOODLE_URL }}
+      HEADLESS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r tests/ui/requirements.txt
+      - name: Chạy 12 kịch bản Selenium
+        shell: bash
+        run: |
+          mkdir -p reports
+          python tests/ui/test_moodle_ui.py -v 2>&1 | tee reports/selenium.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bao-cao-selenium
+          path: reports/

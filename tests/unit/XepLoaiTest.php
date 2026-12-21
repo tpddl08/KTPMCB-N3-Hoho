@@ -47,4 +47,20 @@ final class XepLoaiTest extends TestCase
     {
         $this->assertSame('Xuất sắc', XepLoai::xepLoaiDiemKiemTra(9.0));
     }
+
+    // Bổ sung (BVA sát biên)
+    public function testTC04_09_satBienTrenKhongHopLe(): void
+    {
+        $this->assertSame('Không hợp lệ', XepLoai::xepLoaiDiemKiemTra(10.1));
+    }
+
+    public function testTC04_10_satBienDuoiXuatSacLaDat(): void
+    {
+        $this->assertSame('Đạt', XepLoai::xepLoaiDiemKiemTra(8.9));
+    }
+
+    public function testTC04_11_satBienDuoiDatLaKhongDat(): void
+    {
+        $this->assertSame('Không đạt', XepLoai::xepLoaiDiemKiemTra(4.9));
+    }
 }
